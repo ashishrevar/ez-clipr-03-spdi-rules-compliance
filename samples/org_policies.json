@@ -1,0 +1,18 @@
+[
+  {
+    "org": "SecureHealth Lab",
+    "privacy_policy_published": true,
+    "prior_written_consent": true,
+    "purpose_limitation": true,
+    "grievance_officer_named": true,
+    "documented_iso27001_or_equiv": true
+  },
+  {
+    "org": "QuickShop App",
+    "privacy_policy_published": true,
+    "prior_written_consent": false,
+    "purpose_limitation": true,
+    "grievance_officer_named": false,
+    "documented_iso27001_or_equiv": false
+  }
+]
